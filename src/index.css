@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f8fafc;   /* Light background - like your original HTML */
+  color: #1e2937;              /* Dark text color (almost black) */
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Fix for cards and containers */
+.bg-white, .bg-[#1e2937], .card {
+  background-color: #ffffff !important;
+  color: #1e2937 !important;     /* Dark text inside cards */
+  border: 1px solid #e2e8f0;
+}
+
+/* Fix headings and important text */
+h1, h2, h3 {
+  color: #1e2937 !important;
+}
+
+/* Make sure links and buttons are visible */
+a {
+  color: #1e40af;
+}
