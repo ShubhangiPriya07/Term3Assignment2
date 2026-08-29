@@ -9,9 +9,11 @@ body {
 }
 
 /* Fix for cards and containers */
-.bg-white, .bg-[#1e2937], .card {
+.bg-white,
+.bg-\[\#1e2937\],
+.card {
   background-color: #ffffff !important;
-  color: #1e2937 !important;     /* Dark text inside cards */
+  color: #1e2937 !important;
   border: 1px solid #e2e8f0;
 }
 
